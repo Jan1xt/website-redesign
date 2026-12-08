@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Living Potential Care Farming</title>
+    <link rel="stylesheet" type="text/css" href="LP.css">
+    <meta name="description" content="Description here" />
+    <meta name="keywords" content="Keywords here" />
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="Living Potential Logo.avif" alt="Logo of Living Potential Care Farming">
+        </div>
+
+        <nav>
+            <div class="dropdown">About Us
+
+                <div class="dropdown-menu">
+                    <a href="index.html">Home</a>
+                    <a href="News.html">News</a>
+                    <a href="FAQs.html">FAQs</a>
+                </div>
+            </div>
+
+            <div class="dropdown">Farm
+
+                <div class="dropdown-menu">
+                    <a href="Carefarm.html">Care Farm</a>
+                    <a href="Woodlandcabin.html">Woodland Cabin</a>
+                </div>
+            </div>
+
+            <div class="dropdown">Events
+
+                <div class="dropdown-menu">
+                    <a href="TGG.html">The Grief Garden</a>
+                    <a href="Calm@theFarm.html">Calm@theFarm</a>
+                </div>
+            </div>
+
+            <div class="dropdown">Contact Us
+
+                <div class="dropdown-menu">
+                    <a href="Contact.html">Contact Us</a>
+                    <a href="Support.html">Support Us</a>
+                    <a href="Location.html">Location</a>
+                </div>
+            </div>
+
+            <div class="search">
+                <form>
+                    <input type="text" placeholder="Search...">
+                    <button type="submit">Go</button>
+                </form>
+            </div>
+        </nav>
+        <script>
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        </script>
+    </header>
+
+    <div class="row-1">
+        <h1>
+            Contact Us
+        </h1>
+        <script>
+            const toggleDarkMode = document.createElement('button');
+            toggleDarkMode.type = 'button';
+            toggleDarkMode.innerText = 'Dark Mode';
+            document.body.appendChild(toggleDarkMode);
+            toggleDarkMode.addEventListener('click', () => {
+                document.body.classList.toggle('dark-mode');
+            });
+        </script>
+    </div>
+
+    <div class="container">
+        <h2>
+            If you’d like more information on what we do or just fancy a chat about the farm, then please do get in
+            touch
+        </h2>
+        <p>
+            For <a href="Carefarm.html" class="greenlink">Care Farm</a> call Katie on <a href="tel:+07871 424067" class="greenlink">07871
+                424067</a> email <a
+                href="mailto:info@livingpotentialcarefarming.org.uk" class="greenlink">info@livingpotentialcarefarming.org.uk</a>
+        </p>
+        <p>
+            For <a href="Event.html" class="greenlink">Event </a>call Kirsty on <a href="tel:+07724 544359" class="greenlink">07724
+                544359</a> email <a
+                href="mailto:kirsty@livingpotentialcarefarming.org.uk" class="greenlink">kirsty@livingpotentialcarefarming.org.uk</a>
+        </p>
+        <p>
+            For <a href="Woodlandcabin.html" class="greenlink">Woodland Cabin </a>call Sarah on <a
+                href="tel:+07521 219254" class="greenlink">07521 219254</a>
+            email <a href="mailto:sarah@livingpotentialcarefarming.org.uk" class="greenlink">sarah@livingpotentialcarefarming.org.uk</a>
+        </p><br>
+        <h2>
+            Alternatively, fill in the form below and we'll get back to you as soon as possible, please state if you are
+            interested in the farm, gardens or woodland. Thank you.
+        </h2>
+        <div class="main-container">
+            <div class="form-container">
+                <form action="Confirmation.html" method="POST">
+                    <input type="text" placeholder="Name" required>
+
+                    <input name="phone" placeholder="Phone" required>
+
+                    <input type="email" placeholder="Email" required>
+
+                    <input type="text" placeholder="Subject">
+
+                    <textarea placeholder="Message" rows="5"></textarea>
+
+                    <button type="submit"><a href="Confirmation.html">Submit</a></button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <img src="Social Farms.avif" alt="Social Farms and Gardens Logo">
+            <p>We are proud to be part of the Social Farms and Gardens network, <br>
+                <a href="https://www.farmgarden.org.uk">www.farmgarden.org.uk</a>
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <img src="ABC Awards.avif" alt="ABC Awards logo">
+            <p>We offer qualifications through ABC, Skills and Education Group</p>
+        </div>
+
+        <div class="footer-col">
+            <img src="Natural England.avif" alt="Natural England logo">
+            <p>Research shows nature based interventions have hugely beneficial results for mental health care. (BRAGG,
+                R., ATKINS, G. 2016. Number 204)</p>
+        </div>
+
+        <div class="footer-col">
+            <img src="Living Potential Logo.avif" alt="Living Potential Logo">
+            <p>Mobile number: <a href="tel:+07849443735">07849 443735</a></p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const backToTop = document.createElement('button');
+    backToTop.innerText = '↑ Top';
+    backToTop.style.position = 'fixed';
+    backToTop.style.bottom = '20px';
+    backToTop.style.right = '20px';
+    backToTop.style.display = 'none';
+    backToTop.style.padding = '10px';
+    backToTop.style.cursor = 'pointer';
+    document.body.appendChild(backToTop);
+    window.addEventListener('scroll', () => {
+        backToTop.style.display = window.scrollY > 200 ? 'block' : 'none';
+    });
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>
+
+</html>
